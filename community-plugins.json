@@ -262,5 +262,13 @@
     "description": "Sets the garden's scrollbar state (hidden, on hover, or always visible) and scrolls the right column on a single bar.",
     "repo": "err510/garden-plugin-scrollbars",
     "screenshot": "screenshot.png"
+  },
+  {
+    "id": "callout-links",
+    "name": "Callout Links",
+    "author": "Kolten",
+    "description": "Renders embedded callouts cleanly without extra embed frames, links titles back to published source notes, and adds callout hover previews and jump highlights.",
+    "repo": "koltensaccount/garden-plugin-callout-links",
+    "screenshot": "screenshot.png"
   }
 ]
